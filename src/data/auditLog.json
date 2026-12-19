@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": 1,
+    "userId": 4,
+    "action": "User created",
+    "details": "Sample audit activity: User created",
+    "createdAt": "2026-10-03T16:12:33.900Z"
+  },
+  {
+    "id": 2,
+    "userId": 5,
+    "action": "Post removed",
+    "details": "Sample audit activity: Post removed",
+    "createdAt": "2026-09-02T16:12:33.900Z"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "action": "User suspended",
+    "details": "Sample audit activity: User suspended",
+    "createdAt": "2026-07-19T16:12:33.900Z"
+  },
+  {
+    "id": 4,
+    "userId": 3,
+    "action": "Report reviewed",
+    "details": "Sample audit activity: Report reviewed",
+    "createdAt": "2026-09-30T16:12:33.900Z"
+  },
+  {
+    "id": 5,
+    "userId": 4,
+    "action": "User role updated",
+    "details": "Sample audit activity: User role updated",
+    "createdAt": "2026-11-06T17:12:33.900Z"
+  },
+  {
+    "id": 6,
+    "userId": 4,
+    "action": "Post approved",
+    "details": "Sample audit activity: Post approved",
+    "createdAt": "2026-09-04T16:12:33.900Z"
+  },
+  {
+    "id": 7,
+    "userId": 5,
+    "action": "User unbanned",
+    "details": "Sample audit activity: User unbanned",
+    "createdAt": "2026-10-30T16:12:33.900Z"
+  },
+  {
+    "id": 8,
+    "userId": 3,
+    "action": "Login successful",
+    "details": "Sample audit activity: Login successful",
+    "createdAt": "2026-11-17T17:12:33.900Z"
+  }
+]

@@ -1,1 +1,146 @@
-[]
+[
+  {
+    "id": 1,
+    "postId": 13,
+    "reporterId": 13,
+    "reason": "Harassment",
+    "status": "approved",
+    "createdAt": "2026-12-04T17:12:33.900Z"
+  },
+  {
+    "id": 2,
+    "postId": 50,
+    "reporterId": 1,
+    "reason": "False information",
+    "status": "removed",
+    "createdAt": "2026-10-09T16:12:33.900Z"
+  },
+  {
+    "id": 3,
+    "postId": 61,
+    "reporterId": 28,
+    "reason": "Inappropriate content",
+    "status": "pending",
+    "createdAt": "2026-08-03T16:12:33.900Z"
+  },
+  {
+    "id": 4,
+    "postId": 42,
+    "reporterId": 5,
+    "reason": "Harassment",
+    "status": "approved",
+    "createdAt": "2026-07-01T16:12:33.900Z"
+  },
+  {
+    "id": 5,
+    "postId": 14,
+    "reporterId": 21,
+    "reason": "Harassment",
+    "status": "approved",
+    "createdAt": "2026-08-13T16:12:33.900Z"
+  },
+  {
+    "id": 6,
+    "postId": 10,
+    "reporterId": 19,
+    "reason": "Harassment",
+    "status": "removed",
+    "createdAt": "2026-06-29T16:12:33.900Z"
+  },
+  {
+    "id": 7,
+    "postId": 19,
+    "reporterId": 20,
+    "reason": "Spam",
+    "status": "approved",
+    "createdAt": "2026-09-30T16:12:33.900Z"
+  },
+  {
+    "id": 8,
+    "postId": 28,
+    "reporterId": 18,
+    "reason": "False information",
+    "status": "approved",
+    "createdAt": "2026-07-07T16:12:33.900Z"
+  },
+  {
+    "id": 9,
+    "postId": 56,
+    "reporterId": 6,
+    "reason": "Harassment",
+    "status": "removed",
+    "createdAt": "2026-07-16T16:12:33.900Z"
+  },
+  {
+    "id": 10,
+    "postId": 47,
+    "reporterId": 14,
+    "reason": "False information",
+    "status": "approved",
+    "createdAt": "2026-07-07T16:12:33.900Z"
+  },
+  {
+    "id": 11,
+    "postId": 49,
+    "reporterId": 24,
+    "reason": "Copyright violation",
+    "status": "approved",
+    "createdAt": "2026-11-07T17:12:33.900Z"
+  },
+  {
+    "id": 12,
+    "postId": 57,
+    "reporterId": 30,
+    "reason": "Harassment",
+    "status": "pending",
+    "createdAt": "2026-07-06T16:12:33.900Z"
+  },
+  {
+    "id": 13,
+    "postId": 107,
+    "reporterId": 14,
+    "reason": "Copyright violation",
+    "status": "approved",
+    "createdAt": "2026-12-07T17:12:33.900Z"
+  },
+  {
+    "id": 14,
+    "postId": 109,
+    "reporterId": 17,
+    "reason": "Copyright violation",
+    "status": "pending",
+    "createdAt": "2026-10-04T16:12:33.900Z"
+  },
+  {
+    "id": 15,
+    "postId": 26,
+    "reporterId": 22,
+    "reason": "Spam",
+    "status": "approved",
+    "createdAt": "2026-11-06T17:12:33.900Z"
+  },
+  {
+    "id": 16,
+    "postId": 40,
+    "reporterId": 10,
+    "reason": "Harassment",
+    "status": "approved",
+    "createdAt": "2026-10-04T16:12:33.900Z"
+  },
+  {
+    "id": 17,
+    "postId": 27,
+    "reporterId": 11,
+    "reason": "Copyright violation",
+    "status": "removed",
+    "createdAt": "2026-10-25T16:12:33.900Z"
+  },
+  {
+    "id": 18,
+    "postId": 42,
+    "reporterId": 24,
+    "reason": "Harassment",
+    "status": "approved",
+    "createdAt": "2026-09-24T16:12:33.900Z"
+  }
+]
